@@ -1,0 +1,24 @@
+{
+  // Ed Macros — example configuration
+  //
+  // Replace VID&XXXX_PID&XXXX with your keyboard's hardware ID.
+  // Enable Concise logging (tray → Logging → Concise) then press keys
+  // to find the exact identifier for your device.
+  //
+  // Input key names come from the .NET Keys enum (e.g. Up, Down, F1, OemPeriod).
+  // Prefix with "Shift+" to match only when Shift is held (e.g. "Shift+D6").
+  // Use hex VK codes (e.g. "0x28") as an alternative to key names.
+  //
+  // Output tokens are separated by " + ".
+  // Plain text is auto-translated by the editor (Hello → H + e + l + l + o).
+  // Spaces become 0x20.  Hex VK codes are injected as virtual key events.
+  // Unicode characters are injected directly and work for accented/special chars.
+
+  "Remaps": [
+    { "Keyboard": "VID&XXXX_PID&XXXX", "Input": "Down",     "Output": "0x20"                          },
+    { "Keyboard": "VID&XXXX_PID&XXXX", "Input": "Up",       "Output": "0x25"                          },
+    { "Keyboard": "VID&XXXX_PID&XXXX", "Input": "F1",       "Output": "H + e + l + l + o"             },
+    { "Keyboard": "VID&XXXX_PID&XXXX", "Input": "F2",       "Output": "H + i + 0x20 + t + h + e + r + e" },
+    { "Keyboard": "VID&XXXX_PID&XXXX", "Input": "Shift+D6", "Output": "^"                             }
+  ]
+}
