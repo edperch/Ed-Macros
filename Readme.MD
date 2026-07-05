@@ -41,12 +41,12 @@ Right-click the tray icon → **Logging** → **Concise**, then right-click agai
 Press a few keys on the keyboard you want to remap. The log will record entries like:
 
 ```
-[2026-07-02 17:40:36.822] VID&XXXX_PID&XXXX | Key pressed: "Up"
-[2026-07-02 17:40:38.471] VID&XXXX_PID&XXXX | Key pressed: "Down"
-[2026-07-02 17:40:40.100] VID&XXXX_PID&XXXX | Key pressed: "Shift+D6"
+[2026-07-02 17:40:36.822] VID_XXXX&PID_XXXX | Key pressed: "Up"
+[2026-07-02 17:40:38.471] VID_XXXX&PID_XXXX | Key pressed: "Down"
+[2026-07-02 17:40:40.100] VID_XXXX&PID_XXXX | Key pressed: "Shift+D6"
 ```
 
-Right-click the tray icon → **View Log** to read the output. The `VID&XXXX_PID&XXXX` portion is the stable hardware identifier for that keyboard.
+Right-click the tray icon → **View Log** to read the output. The `VID_XXXX&PID_XXXX` portion is the stable hardware identifier for that keyboard.
 
 The log also shows the exact key name or `Shift+`-prefixed key name to use as the input in your remap rules.
 
@@ -142,18 +142,18 @@ Each row in the table represents one rule:
 ```json
 {
   "Remaps": [
-    { "Keyboard": "VID&XXXX_PID&XXXX", "Input": "0x28",      "Output": "0x20"                    },
-    { "Keyboard": "VID&XXXX_PID&XXXX", "Input": "0x26",      "Output": "0x25"                    },
-    { "Keyboard": "VID&XXXX_PID&XXXX", "Input": "Shift+D6",  "Output": "^"                       },
-    { "Keyboard": "VID&XXXX_PID&XXXX", "Input": "F1",        "Output": "H + e + l + l + o"       },
-    { "Keyboard": "VID&XXXX_PID&XXXX", "Input": "F2",        "Output": "H + i + 0x20 + t + h + e + r + e" }
+    { "Keyboard": "VID_XXXX&PID_XXXX", "Input": "0x28",      "Output": "0x20"                    },
+    { "Keyboard": "VID_XXXX&PID_XXXX", "Input": "0x26",      "Output": "0x25"                    },
+    { "Keyboard": "VID_XXXX&PID_XXXX", "Input": "Shift+D6",  "Output": "^"                       },
+    { "Keyboard": "VID_XXXX&PID_XXXX", "Input": "F1",        "Output": "H + e + l + l + o"       },
+    { "Keyboard": "VID_XXXX&PID_XXXX", "Input": "F2",        "Output": "H + i + 0x20 + t + h + e + r + e" }
   ]
 }
 ```
 
 ### Keyboard identifier
 
-The `Keyboard` value is matched using a **substring** check against the full device path. This is deliberate: Bluetooth keyboards generate a new session instance ID every time they reconnect, but the `VID&XXXX_PID&XXXX` portion is always stable. Using just the VID+PID means the config survives reconnects without editing.
+The `Keyboard` value is matched using a **substring** check against the full device path. This is deliberate: Bluetooth keyboards generate a new session instance ID every time they reconnect, but the `VID_XXXX&PID_XXXX` portion is always stable. Using just the VID+PID means the config survives reconnects without editing.
 
 For USB keyboards where two devices share the same VID+PID, paste the full device path to disambiguate.
 
@@ -294,8 +294,8 @@ Logging is controlled via the tray menu (Logging → Off / Concise / Verbose) or
 
 **Concise format:**
 ```
-[2026-07-02 17:40:36.822] VID&XXXX_PID&XXXX | Key pressed: "Up"
-[2026-07-02 17:40:40.100] VID&XXXX_PID&XXXX | Key pressed: "Shift+D6"
+[2026-07-02 17:40:36.822] VID_XXXX&PID_XXXX | Key pressed: "Up"
+[2026-07-02 17:40:40.100] VID_XXXX&PID_XXXX | Key pressed: "Shift+D6"
 ```
 
 Concise mode logs all connected keyboards, not just configured ones — useful when setting up new rules, as you can see the exact key name or `Shift+`-prefixed form to enter in the editor.

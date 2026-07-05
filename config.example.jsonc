@@ -1,7 +1,7 @@
 {
   // Ed Macros — example configuration
   //
-  // Replace VID&XXXX_PID&XXXX with your keyboard's hardware ID.
+  // Replace VID_XXXX&PID_XXXX with your keyboard's hardware ID.
   // Enable Concise logging (tray → Logging → Concise) then press keys
   // to find the exact identifier for your device.
   //
@@ -15,10 +15,10 @@
   // Unicode characters are injected directly and work for accented/special chars.
 
   "Remaps": [
-    { "Keyboard": "VID&XXXX_PID&XXXX", "Input": "Down",     "Output": "0x20"                          },
-    { "Keyboard": "VID&XXXX_PID&XXXX", "Input": "Up",       "Output": "0x25"                          },
-    { "Keyboard": "VID&XXXX_PID&XXXX", "Input": "F1",       "Output": "H + e + l + l + o"             },
-    { "Keyboard": "VID&XXXX_PID&XXXX", "Input": "F2",       "Output": "H + i + 0x20 + t + h + e + r + e" },
-    { "Keyboard": "VID&XXXX_PID&XXXX", "Input": "Shift+D6", "Output": "^"                             }
+    { "Keyboard": "VID_XXXX&PID_XXXX", "Input": "Down",     "Output": "0x20"                          },
+    { "Keyboard": "VID_XXXX&PID_XXXX", "Input": "Up",       "Output": "0x25"                          },
+    { "Keyboard": "VID_XXXX&PID_XXXX", "Input": "F1",       "Output": "H + e + l + l + o"             },
+    { "Keyboard": "VID_XXXX&PID_XXXX", "Input": "F2",       "Output": "H + i + 0x20 + t + h + e + r + e" },
+    { "Keyboard": "VID_XXXX&PID_XXXX", "Input": "Shift+D6", "Output": "^"                             }
   ]
 }
